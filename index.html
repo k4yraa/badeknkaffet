@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&family=Abril+Fatface&display=swap');
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:#fff8f5; font-family:'Nunito',sans-serif; color:#2a1a14; overflow-x:hidden; }
+
+  .petal { position:fixed; border-radius:50% 50% 50% 0; opacity:0; animation:fall linear infinite; pointer-events:none; z-index:0; }
+  @keyframes fall { 0%{transform:translateY(-30px) rotate(0deg);opacity:.85} 100%{transform:translateY(110vh) rotate(400deg);opacity:0} }
+  @keyframes fadeUp { from{opacity:0;transform:translateY(20px)} to{opacity:1;transform:translateY(0)} }
+  @keyframes pop { 0%{transform:scale(0.7);opacity:0} 60%{transform:scale(1.1)} 100%{transform:scale(1);opacity:1} }
+  @keyframes shake { 0%,100%{transform:rotate(-4deg)} 50%{transform:rotate(4deg)} }
+  @keyframes bounce { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+
+  .hero { position:relative; z-index:1; padding:3.5rem 1.5rem 1rem; text-align:center; }
+  .emoji-big { font-size:60px; display:block; margin-bottom:.8rem; animation:bounce 2s ease-in-out infinite; }
+  .tag { font-size:12px; letter-spacing:3px; text-transform:uppercase; color:#c4856a; font-weight:800; opacity:0; animation:fadeUp .8s ease .3s forwards; margin-bottom:.6rem; }
+  .name { font-family:'Abril Fatface',serif; font-size:clamp(80px,18vw,130px); color:#2a1a14; line-height:.95; opacity:0; animation:fadeUp 1s ease .5s forwards; }
+  .name span { color:#e8725a; }
+  .subtitle { font-size:16px; color:#8b6e62; margin-top:.8rem; font-weight:700; opacity:0; animation:fadeUp 1s ease .8s forwards; }
+
+  .section { position:relative; z-index:1; max-width:680px; margin:0 auto; padding:.5rem 1.2rem; }
+
+  .card { background:#fff; border:2.5px solid #f5ddd5; border-radius:20px; padding:1.6rem 1.8rem; margin-bottom:1rem; opacity:0; animation:fadeUp .9s ease forwards; }
+  .card:nth-child(1){animation-delay:1s}
+  .card:nth-child(2){animation-delay:1.2s}
+  .card:nth-child(3){animation-delay:1.4s}
+  .card:nth-child(4){animation-delay:1.6s}
+
+  .card-header { display:flex; align-items:center; gap:10px; margin-bottom:.9rem; }
+  .card-emoji { font-size:26px; display:inline-block; animation:shake 2.5s ease-in-out infinite; }
+  .card-title { font-family:'Abril Fatface',serif; font-size:20px; color:#2a1a14; }
+  .card-text { font-size:15px; line-height:1.8; color:#5a3a2e; }
+  .card-text strong { color:#e8725a; font-weight:900; }
+
+  .ozur-card {
+    background:#fff0eb;
+    border:3px dashed #e8725a;
+    border-radius:20px;
+    padding:1.8rem;
+    margin-bottom:1rem;
+    text-align:center;
+    opacity:0;
+    animation:pop .9s ease 1.8s forwards;
+  }
+  .ozur-title { font-family:'Abril Fatface',serif; font-size:26px; color:#e8725a; margin-bottom:.6rem; }
+  .ozur-emoji { font-size:44px; display:block; margin:.8rem 0; animation:bounce 1.4s ease-in-out infinite; }
+  .ozur-text { font-size:15px; line-height:1.85; color:#5a3a2e; }
+  .ozur-text strong { color:#e8725a; font-weight:900; }
+
+  .imza-area { text-align:center; padding:2rem 1.5rem 3.5rem; position:relative; z-index:1; opacity:0; animation:fadeUp .9s ease 2.2s forwards; }
+  .imza-line { width:50px; height:3px; background:#e8725a; margin:0 auto .8rem; border-radius:3px; }
+  .imza-text { font-size:12px; letter-spacing:2px; text-transform:uppercase; color:#c4856a; font-weight:800; }
+  .imza-names { font-family:'Abril Fatface',serif; font-size:22px; color:#2a1a14; margin-top:5px; }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <span class="emoji-big">💀</span>
+  <p class="tag">hayatının en önemli sitesi</p>
+  <h1 class="name">Ba<span>de</span></h1>
+  <p class="subtitle">tebrikler, sana site yaptık 😭</p>
+</div>
+
+<div class="section">
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-emoji">🫵</span>
+      <span class="card-title">sen kimsin biliyor musun?</span>
+    </div>
+    <p class="card-text">
+      Sen bizim hayatımızda <strong>hem en güzel</strong> hem de <strong>en sabırlı</strong> insansın. 
+      Çünkü bizi tanıyorsun. Bizi tanıyıp yine de yanımızda duruyorsun. 
+      Bu ya büyük bir sevgi ya da ciddi bir karar hatası. 
+      İkisi de olabilir. <strong>Ama biz seni seviyoruz.</strong> 🧡
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-emoji">🏅</span>
+      <span class="card-title">resmi ödülün var</span>
+    </div>
+    <p class="card-text">
+      Batu ve Kayra'nın saçmalıklarına <strong>en uzun süre dayanan kişi</strong> ödülü 
+      bu yıl da sana verildi. Tebrikler Bade. 
+      Kimse bu ödülü senden alamaz. <strong>Kimse.</strong> 🏆<br><br>
+      Plaket yok ama bu site var. Bu daha iyi, değil mi? <strong>Değil mi??</strong>
+    </p>
+  </div>
+
+  <div class="ozur-card">
+    <p class="ozur-title">🙇🙇 büyük özür</p>
+    <span class="ozur-emoji">😬</span>
+    <p class="ozur-text">
+      Yaptığımız <strong>her saçmalık</strong> için,<br>
+      söylediğimiz <strong>her aptallık</strong> için,<br>
+      seni <strong>çıldırtan her an</strong> için —<br><br>
+      gerçekten özür dileriz. Yürekten.<br><br>
+      Ama şunu da bil ki: <strong>bir daha yapacağız.</strong><br>
+      Çünkü biz buyuz. Ve sen bizi kabullenmişsin artık. 
+      Hoş geldin aileye. <strong>Çıkış yok.</strong> 😇
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-emoji">💌</span>
+      <span class="card-title">son olarak</span>
+    </div>
+    <p class="card-text">
+      Bu siteyi yapmak istedik çünkü sana <strong>ne kadar değer verdiğimizi</strong> 
+      göstermek istedik. Seninle geçirilen her an, 
+      her kahkaha, her saçmalık — hepsi bizim için çok kıymetli.<br><br>
+      Sen iyi birisin Bade. <strong>Gerçekten çok iyisin.</strong> 
+      Ve biz şanslıyız ki sen bizim arkadaşımızsın. 🌸
+    </p>
+  </div>
+
+</div>
+
+<div class="imza-area">
+  <div class="imza-line"></div>
+  <p class="imza-text">bu siteyi yapan iki deli</p>
+  <p class="imza-names">Batu & Kayra 💛</p>
+</div>
+
+<script>
+  const colors=['#f4a7a0','#f7c5b8','#e8a090','#fbc4c4','#fad4c8'];
+  for(let i=0;i<22;i++){
+    const p=document.createElement('div');
+    p.className='petal';
+    p.style.cssText=`left:${Math.random()*100}vw;background:${colors[Math.floor(Math.random()*colors.length)]};width:${6+Math.random()*8}px;height:${8+Math.random()*10}px;animation-duration:${4+Math.random()*6}s;animation-delay:${Math.random()*8}s;`;
+    document.body.appendChild(p);
+  }
+</script>
+</body>
+</html>
